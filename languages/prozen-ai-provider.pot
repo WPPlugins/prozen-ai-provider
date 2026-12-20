@@ -1,0 +1,378 @@
+# Copyright (C) 2026 Igor Torkhov
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Prozen AI Provider 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prozen-ai-provider\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-20T17:15:28+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: prozen-ai-provider\n"
+
+#. Plugin Name of the plugin
+#: prozen-ai-provider.php
+#: src/Admin/Settings.php:644
+#: src/Admin/Settings.php:645
+msgid "Prozen AI Provider"
+msgstr ""
+
+#. Description of the plugin
+#: prozen-ai-provider.php
+msgid "Universal OpenAI-compatible AI Provider for WordPress AI Client with built-in HTTP/SOCKS5 proxy support for local and cloud endpoints."
+msgstr ""
+
+#. Author of the plugin
+#: prozen-ai-provider.php
+msgid "Igor Torkhov"
+msgstr ""
+
+#. Author URI of the plugin
+#: prozen-ai-provider.php
+msgid "https://prozen.ru/"
+msgstr ""
+
+#: src/Admin/Settings.php:416
+#: src/Admin/Settings.php:525
+msgid "Insufficient permissions."
+msgstr ""
+
+#: src/Admin/Settings.php:422
+#: src/Admin/Settings.php:482
+#: src/Admin/SettingsPage.php:73
+msgid "Unknown error"
+msgstr ""
+
+#. translators: %d: number of models fetched from the endpoint.
+#: src/Admin/Settings.php:441
+#: src/Admin/Settings.php:473
+#, php-format
+msgid "Models updated: %d models fetched."
+msgstr ""
+
+#: src/Admin/Settings.php:486
+msgid "Failed to fetch models"
+msgstr ""
+
+#: src/Admin/Settings.php:533
+msgid "Prompt cannot be empty."
+msgstr ""
+
+#: src/Admin/Settings.php:536
+msgid "Model not selected."
+msgstr ""
+
+#: src/Admin/Settings.php:624
+msgid "Invalid JSON response."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:70
+msgid "Failed to refresh models."
+msgstr ""
+
+#. translators: %s: error message returned by the browser, for example "Failed to fetch".
+#: src/Admin/SettingsPage.php:72
+#, php-format
+msgid "Network error: %s"
+msgstr ""
+
+#. translators: 1: number of visible models, 2: total number of models.
+#: src/Admin/SettingsPage.php:75
+#, php-format
+msgid "%1$s / %2$s models"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:135
+msgid "Prozen AI Provider Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:136
+msgid "Connect any OpenAI-compatible server (Ollama, LM Studio, vLLM, Groq, OpenRouter, or local proxies)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:144
+msgid "API Base URL"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:153
+msgid "Configured via PROZEN_AI_BASE_URL constant in wp-config.php."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:155
+msgid "E.g. http://localhost:11434/v1 for Ollama, http://192.168.1.10:1234/v1 for LM Studio."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:163
+msgid "Use API Key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:168
+msgid "Enable to send the API Key (from Connector settings) in Authorization header. Disable for local servers like Ollama that do not require authentication."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:173
+msgid "Request Timeout (seconds)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:179
+msgid "Local models running on CPU/GPU may take longer to respond."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:184
+msgid "Text Generation API Mode"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:202
+msgid "Proxy (optional)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:203
+msgid "Route AI requests through an HTTP or SOCKS5 proxy. Leave disabled for a direct connection."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:208
+msgid "Enable Proxy"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:217
+msgid "Configured via PROZEN_AI_PROXY_ENABLED constant in wp-config.php."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:219
+msgid "When enabled, AI requests to the configured endpoint are sent through the proxy instead of a direct connection."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:227
+msgid "Proxy Type"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:240
+msgid "Configured via PROZEN_AI_PROXY_SCHEME constant in wp-config.php."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:242
+msgid "SOCKS5 requires the cURL extension (enabled on most WordPress installations)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:250
+msgid "Proxy Host"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:259
+msgid "Configured via PROZEN_AI_PROXY_HOST constant in wp-config.php."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:261
+msgid "Proxy server hostname or IP address."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:269
+msgid "Proxy Port"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:279
+msgid "Configured via PROZEN_AI_PROXY_PORT constant in wp-config.php."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:281
+msgid "Proxy server port."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:289
+msgid "Proxy Username"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:299
+msgid "Configured via PROZEN_AI_PROXY_USERNAME constant in wp-config.php."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:301
+msgid "Leave empty for a proxy without authentication."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:309
+msgid "Proxy Password"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:315
+msgid "Configured via wp-config.php constant"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:315
+msgid "•••••••• (saved — leave blank to keep)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:321
+msgid "Clear saved proxy password"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:328
+msgid "Configured via PROZEN_AI_PROXY_PASSWORD constant in wp-config.php."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:330
+msgid "Stored encrypted in the WordPress options table. For production sites, prefer defining PROZEN_AI_PROXY_PASSWORD in wp-config.php."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:340
+msgid "Model Capabilities and Priorities"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:341
+msgid "Select capabilities for each model and designate default models. The default model is placed at the top for WordPress features."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:345
+msgid "Refresh Models"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:353
+msgid "No models cached yet. Click \"Refresh Models\" or save your connection settings to fetch models from the endpoint."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:360
+msgid "Filter models"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:362
+msgid "Filter models…"
+msgstr ""
+
+#. translators: %d: number of models.
+#: src/Admin/SettingsPage.php:366
+#, php-format
+msgid "%d models"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:371
+msgid "Show all"
+msgstr ""
+
+#. translators: %d: number of models shown.
+#: src/Admin/SettingsPage.php:374
+#, php-format
+msgid "Show first %d"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:380
+msgid "Default Models"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:381
+msgid "Select the default model for each capability. These are used by WordPress features when no specific model is chosen."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:385
+msgid "Default Text/Chat Model"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:390
+#: src/Admin/SettingsPage.php:404
+#: src/Admin/SettingsPage.php:418
+msgid "— Select —"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:399
+msgid "Default Image Generation Model"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:413
+msgid "Default Embedding Model"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:427
+msgid "Model Capabilities"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:428
+msgid "Enable capabilities for each model. Uncheck all boxes to hide an unsupported model from WordPress. Hover column headers for details."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:432
+msgid "Model ID"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:433
+msgid "Text Generation"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:434
+msgid "Chat Completion"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:435
+msgid "Vision / Multimodal"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:436
+msgid "Image Generation"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:437
+msgid "Embeddings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:438
+msgid "Text-to-Speech (not supported yet: TTS-only models are hidden from WordPress)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:476
+msgid "Test Model"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:477
+msgid "Send a test prompt to verify the model and connection work correctly."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:482
+msgid "Select model to test"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:484
+msgid "— Select a model —"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:492
+msgid "API endpoint type"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:494
+msgid "/v1/chat/completions"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:495
+msgid "/v1/responses"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:501
+msgid "Test prompt"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:504
+msgid "Enter your test prompt here…"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:507
+msgid "Send Test Request"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:513
+msgid "Response"
+msgstr ""
+
+#: src/Models/ModelsRepository.php:150
+msgid "The API base URL has not been configured yet."
+msgstr ""
+
+#: src/Models/ModelsRepository.php:361
+#: src/Models/ModelsRepository.php:367
+msgid "Invalid response format from endpoint."
+msgstr ""
+
+#: src/Provider/ProzenProvider.php:125
+msgid "Universal OpenAI-compatible provider for local (Ollama, vLLM) and remote endpoints."
+msgstr ""

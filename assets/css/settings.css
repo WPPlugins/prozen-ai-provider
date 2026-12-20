@@ -1,0 +1,19 @@
+#prozen-ai-models-table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+#prozen-ai-models-table th:not(:first-child),
+#prozen-ai-models-table td:not(:first-child) {
+    width: 56px;
+    text-align: center;
+}
+
+#prozen-ai-models-table th:first-child {
+    width: auto;
+    min-width: 200px;
+}
+
+#prozen-ai-models-table th[title] {
+    cursor: help;
+}
